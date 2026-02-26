@@ -1,0 +1,112 @@
+QMainWindow {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #f8f4ff, stop:0.5 #f1fbff, stop:1 #fff4e6);
+}
+
+QLabel {
+    color: #1f2933;
+    font-size: 14px;
+}
+
+QLineEdit, QTextEdit, QListWidget, QComboBox {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 6px;
+    selection-background-color: #ffb703;
+}
+
+QListWidget#mediaDropList {
+    border: 1px solid #cbd5e1;
+}
+
+QListWidget#mediaDropList[dropActive="true"] {
+    border: 2px dashed #ff8c3a;
+    background: #fff6ee;
+}
+
+QPushButton {
+    background: #ff6b35;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background: #ff8c3a;
+}
+
+QPushButton:pressed {
+    background: #f25c2a;
+}
+
+QTabWidget::pane {
+    border: none;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 6px;
+}
+
+QTabBar::tab {
+    background: #0ea5e9;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin-right: 4px;
+    font-weight: 600;
+}
+
+QTabBar::tab:selected {
+    background: #0284c7;
+}
+
+QDialog#settingsDialog {
+    background: #ffffff;
+    border: 1px solid #d6dee8;
+    border-radius: 12px;
+}
+
+QDialog#settingsDialog QLabel {
+    color: #1f2933;
+}
+
+QDialog#settingsDialog QLineEdit,
+QDialog#settingsDialog QTextEdit,
+QDialog#settingsDialog QComboBox {
+    background: #ffffff;
+    color: #1f2933;
+}
+
+QGroupBox {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 12px;
+    background: #ffffff;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 6px;
+    color: #334155;
+    font-weight: 600;
+}
+
+#statValue {
+    font-size: 24px;
+    color: #ff6b35;
+    font-weight: 700;
+}
+
+QStatusBar {
+    background: #1f2937;
+    color: #f8fafc;
+}
+
+QStatusBar QLabel {
+    color: #f8fafc;
+}
